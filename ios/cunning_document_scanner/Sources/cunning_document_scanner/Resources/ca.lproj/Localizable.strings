@@ -10,3 +10,14 @@
 "cunning_document_scanner_filter_color" = "Color";
 "cunning_document_scanner_filter_grayscale" = "Escala de grisos";
 "cunning_document_scanner_filter_bw" = "B/N";
+"cunning_document_scanner_camera_searching" = "Enquadra el document";
+"cunning_document_scanner_camera_move_closer" = "Apropa't més";
+"cunning_document_scanner_camera_hold_steady" = "Mantén el dispositiu quiet";
+"cunning_document_scanner_camera_capturing" = "S'està capturant…";
+"cunning_document_scanner_camera_processing" = "S'està preparant el document…";
+"cunning_document_scanner_camera_auto" = "Automàtic";
+"cunning_document_scanner_camera_manual" = "Manual";
+"cunning_document_scanner_camera_capture" = "Captura";
+"cunning_document_scanner_camera_flash_auto" = "Flaix: automàtic";
+"cunning_document_scanner_camera_flash_on" = "Flaix: activat";
+"cunning_document_scanner_camera_flash_off" = "Flaix: desactivat";

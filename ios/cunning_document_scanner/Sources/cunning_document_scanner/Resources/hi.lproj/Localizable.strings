@@ -10,3 +10,14 @@
 "cunning_document_scanner_filter_color" = "रंग";
 "cunning_document_scanner_filter_grayscale" = "ग्रेस्केल";
 "cunning_document_scanner_filter_bw" = "श्वेत-श्याम";
+"cunning_document_scanner_camera_searching" = "दस्तावेज़ को फ़्रेम में रखें";
+"cunning_document_scanner_camera_move_closer" = "और पास आएँ";
+"cunning_document_scanner_camera_hold_steady" = "डिवाइस को स्थिर रखें";
+"cunning_document_scanner_camera_capturing" = "कैप्चर हो रहा है…";
+"cunning_document_scanner_camera_processing" = "दस्तावेज़ तैयार हो रहा है…";
+"cunning_document_scanner_camera_auto" = "ऑटो";
+"cunning_document_scanner_camera_manual" = "मैनुअल";
+"cunning_document_scanner_camera_capture" = "कैप्चर करें";
+"cunning_document_scanner_camera_flash_auto" = "फ़्लैश: ऑटो";
+"cunning_document_scanner_camera_flash_on" = "फ़्लैश: चालू";
+"cunning_document_scanner_camera_flash_off" = "फ़्लैश: बंद";

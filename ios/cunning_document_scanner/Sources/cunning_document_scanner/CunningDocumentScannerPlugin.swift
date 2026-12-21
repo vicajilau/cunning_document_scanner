@@ -210,6 +210,13 @@ public class CunningDocumentScannerPlugin: NSObject,
         withCameraAccess { [weak self] in
             guard let self = self else { return }
 
+            // VisionKit's camera has no page limit and only finishes on Save, so a single page
+            // can use the plugin's own camera, which ends the scan after one capture.
+            if self.scannerOptions.singlePageCamera && self.scannerOptions.noOfPages == 1 {
+                self.openSinglePageCamera(from: presentedVC)
+                return
+            }
+
             guard VNDocumentCameraViewController.isSupported else {
                 let errorMsg = "Document camera is not available on this device"
                 self.finish(FlutterError(code: "UNAVAILABLE", message: errorMsg, details: nil))

@@ -10,3 +10,14 @@
 "cunning_document_scanner_filter_color" = "カラー";
 "cunning_document_scanner_filter_grayscale" = "グレースケール";
 "cunning_document_scanner_filter_bw" = "白黒";
+"cunning_document_scanner_camera_searching" = "書類をカメラに映してください";
+"cunning_document_scanner_camera_move_closer" = "もっと近づけてください";
+"cunning_document_scanner_camera_hold_steady" = "動かさないでください";
+"cunning_document_scanner_camera_capturing" = "撮影中…";
+"cunning_document_scanner_camera_processing" = "書類を準備中…";
+"cunning_document_scanner_camera_auto" = "自動";
+"cunning_document_scanner_camera_manual" = "手動";
+"cunning_document_scanner_camera_capture" = "撮影";
+"cunning_document_scanner_camera_flash_auto" = "フラッシュ：自動";
+"cunning_document_scanner_camera_flash_on" = "フラッシュ：オン";
+"cunning_document_scanner_camera_flash_off" = "フラッシュ：オフ";

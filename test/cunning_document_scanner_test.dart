@@ -90,6 +90,7 @@ void main() {
           jpgCompressionQuality: 0.5,
           defaultFilter: IosDocumentFilter.blackAndWhite,
           showFilterBar: false,
+          singlePageCamera: true,
         ),
       );
 
@@ -102,6 +103,7 @@ void main() {
         'jpgCompressionQuality': 0.5,
         'defaultFilter': 'blackAndWhite',
         'showFilterBar': false,
+        'singlePageCamera': true,
       });
     });
 

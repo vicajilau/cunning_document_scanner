@@ -10,3 +10,14 @@
 "cunning_document_scanner_filter_color" = "Barevně";
 "cunning_document_scanner_filter_grayscale" = "Stupně šedi";
 "cunning_document_scanner_filter_bw" = "ČB";
+"cunning_document_scanner_camera_searching" = "Namiřte fotoaparát na dokument";
+"cunning_document_scanner_camera_move_closer" = "Přibližte se";
+"cunning_document_scanner_camera_hold_steady" = "Držte zařízení v klidu";
+"cunning_document_scanner_camera_capturing" = "Snímání…";
+"cunning_document_scanner_camera_processing" = "Připravuje se dokument…";
+"cunning_document_scanner_camera_auto" = "Automaticky";
+"cunning_document_scanner_camera_manual" = "Ručně";
+"cunning_document_scanner_camera_capture" = "Vyfotit";
+"cunning_document_scanner_camera_flash_auto" = "Blesk: automaticky";
+"cunning_document_scanner_camera_flash_on" = "Blesk: zapnutý";
+"cunning_document_scanner_camera_flash_off" = "Blesk: vypnutý";
