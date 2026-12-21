@@ -10,3 +10,14 @@
 "cunning_document_scanner_filter_color" = "Màu";
 "cunning_document_scanner_filter_grayscale" = "Mức xám";
 "cunning_document_scanner_filter_bw" = "Trắng đen";
+"cunning_document_scanner_camera_searching" = "Đặt tài liệu vào khung hình";
+"cunning_document_scanner_camera_move_closer" = "Lại gần hơn";
+"cunning_document_scanner_camera_hold_steady" = "Giữ thiết bị yên";
+"cunning_document_scanner_camera_capturing" = "Đang chụp…";
+"cunning_document_scanner_camera_processing" = "Đang chuẩn bị tài liệu…";
+"cunning_document_scanner_camera_auto" = "Tự động";
+"cunning_document_scanner_camera_manual" = "Thủ công";
+"cunning_document_scanner_camera_capture" = "Chụp";
+"cunning_document_scanner_camera_flash_auto" = "Đèn flash: Tự động";
+"cunning_document_scanner_camera_flash_on" = "Đèn flash: Bật";
+"cunning_document_scanner_camera_flash_off" = "Đèn flash: Tắt";

@@ -10,3 +10,14 @@
 "cunning_document_scanner_filter_color" = "צבע";
 "cunning_document_scanner_filter_grayscale" = "גווני אפור";
 "cunning_document_scanner_filter_bw" = "שחור-לבן";
+"cunning_document_scanner_camera_searching" = "מקמו את המסמך בתוך המסגרת";
+"cunning_document_scanner_camera_move_closer" = "התקרבו";
+"cunning_document_scanner_camera_hold_steady" = "החזיקו את המכשיר יציב";
+"cunning_document_scanner_camera_capturing" = "מצלם…";
+"cunning_document_scanner_camera_processing" = "מכין את המסמך…";
+"cunning_document_scanner_camera_auto" = "אוטומטי";
+"cunning_document_scanner_camera_manual" = "ידני";
+"cunning_document_scanner_camera_capture" = "צלם";
+"cunning_document_scanner_camera_flash_auto" = "מבזק: אוטומטי";
+"cunning_document_scanner_camera_flash_on" = "מבזק: פועל";
+"cunning_document_scanner_camera_flash_off" = "מבזק: כבוי";
