@@ -10,3 +10,14 @@
 "cunning_document_scanner_filter_color" = "Renkli";
 "cunning_document_scanner_filter_grayscale" = "Gri Tonlama";
 "cunning_document_scanner_filter_bw" = "S/B";
+"cunning_document_scanner_camera_searching" = "Belgeyi kameraya gösterin";
+"cunning_document_scanner_camera_move_closer" = "Yaklaşın";
+"cunning_document_scanner_camera_hold_steady" = "Sabit tutun";
+"cunning_document_scanner_camera_capturing" = "Yakalanıyor…";
+"cunning_document_scanner_camera_processing" = "Belge hazırlanıyor…";
+"cunning_document_scanner_camera_auto" = "Otomatik";
+"cunning_document_scanner_camera_manual" = "Elle";
+"cunning_document_scanner_camera_capture" = "Çek";
+"cunning_document_scanner_camera_flash_auto" = "Flaş: Otomatik";
+"cunning_document_scanner_camera_flash_on" = "Flaş: Açık";
+"cunning_document_scanner_camera_flash_off" = "Flaş: Kapalı";

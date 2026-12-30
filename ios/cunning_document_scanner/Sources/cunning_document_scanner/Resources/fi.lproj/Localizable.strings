@@ -10,3 +10,14 @@
 "cunning_document_scanner_filter_color" = "Väri";
 "cunning_document_scanner_filter_grayscale" = "Harmaasävy";
 "cunning_document_scanner_filter_bw" = "M/V";
+"cunning_document_scanner_camera_searching" = "Rajaa asiakirja kuvaan";
+"cunning_document_scanner_camera_move_closer" = "Tule lähemmäs";
+"cunning_document_scanner_camera_hold_steady" = "Pidä laite paikallaan";
+"cunning_document_scanner_camera_capturing" = "Kuvataan…";
+"cunning_document_scanner_camera_processing" = "Valmistellaan asiakirjaa…";
+"cunning_document_scanner_camera_auto" = "Automaattinen";
+"cunning_document_scanner_camera_manual" = "Manuaalinen";
+"cunning_document_scanner_camera_capture" = "Ota kuva";
+"cunning_document_scanner_camera_flash_auto" = "Salama: automaattinen";
+"cunning_document_scanner_camera_flash_on" = "Salama: päällä";
+"cunning_document_scanner_camera_flash_off" = "Salama: pois";

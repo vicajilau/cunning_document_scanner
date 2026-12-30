@@ -10,3 +10,14 @@
 "cunning_document_scanner_filter_color" = "Farge";
 "cunning_document_scanner_filter_grayscale" = "Gråtone";
 "cunning_document_scanner_filter_bw" = "S/H";
+"cunning_document_scanner_camera_searching" = "Plasser dokumentet i bildet";
+"cunning_document_scanner_camera_move_closer" = "Gå nærmere";
+"cunning_document_scanner_camera_hold_steady" = "Hold enheten i ro";
+"cunning_document_scanner_camera_capturing" = "Tar bilde…";
+"cunning_document_scanner_camera_processing" = "Klargjør dokumentet…";
+"cunning_document_scanner_camera_auto" = "Automatisk";
+"cunning_document_scanner_camera_manual" = "Manuell";
+"cunning_document_scanner_camera_capture" = "Ta bilde";
+"cunning_document_scanner_camera_flash_auto" = "Blits: automatisk";
+"cunning_document_scanner_camera_flash_on" = "Blits: på";
+"cunning_document_scanner_camera_flash_off" = "Blits: av";

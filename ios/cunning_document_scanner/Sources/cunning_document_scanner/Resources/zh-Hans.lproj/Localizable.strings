@@ -10,3 +10,14 @@
 "cunning_document_scanner_filter_color" = "彩色";
 "cunning_document_scanner_filter_grayscale" = "灰度";
 "cunning_document_scanner_filter_bw" = "黑白";
+"cunning_document_scanner_camera_searching" = "将文稿置于取景框内";
+"cunning_document_scanner_camera_move_closer" = "再靠近一些";
+"cunning_document_scanner_camera_hold_steady" = "请保持设备稳定";
+"cunning_document_scanner_camera_capturing" = "正在拍摄…";
+"cunning_document_scanner_camera_processing" = "正在准备文稿…";
+"cunning_document_scanner_camera_auto" = "自动";
+"cunning_document_scanner_camera_manual" = "手动";
+"cunning_document_scanner_camera_capture" = "拍摄";
+"cunning_document_scanner_camera_flash_auto" = "闪光灯：自动";
+"cunning_document_scanner_camera_flash_on" = "闪光灯：打开";
+"cunning_document_scanner_camera_flash_off" = "闪光灯：关闭";

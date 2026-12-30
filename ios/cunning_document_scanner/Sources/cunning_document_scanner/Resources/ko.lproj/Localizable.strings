@@ -10,3 +10,14 @@
 "cunning_document_scanner_filter_color" = "컬러";
 "cunning_document_scanner_filter_grayscale" = "회색조";
 "cunning_document_scanner_filter_bw" = "흑백";
+"cunning_document_scanner_camera_searching" = "문서를 화면에 맞추세요";
+"cunning_document_scanner_camera_move_closer" = "더 가까이 가세요";
+"cunning_document_scanner_camera_hold_steady" = "기기를 움직이지 마세요";
+"cunning_document_scanner_camera_capturing" = "촬영 중…";
+"cunning_document_scanner_camera_processing" = "문서 준비 중…";
+"cunning_document_scanner_camera_auto" = "자동";
+"cunning_document_scanner_camera_manual" = "수동";
+"cunning_document_scanner_camera_capture" = "촬영";
+"cunning_document_scanner_camera_flash_auto" = "플래시: 자동";
+"cunning_document_scanner_camera_flash_on" = "플래시: 켬";
+"cunning_document_scanner_camera_flash_off" = "플래시: 끔";

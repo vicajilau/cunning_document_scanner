@@ -10,3 +10,14 @@
 "cunning_document_scanner_filter_color" = "Kleur";
 "cunning_document_scanner_filter_grayscale" = "Grijswaarden";
 "cunning_document_scanner_filter_bw" = "Z/W";
+"cunning_document_scanner_camera_searching" = "Houd het document in beeld";
+"cunning_document_scanner_camera_move_closer" = "Ga dichterbij";
+"cunning_document_scanner_camera_hold_steady" = "Houd het apparaat stil";
+"cunning_document_scanner_camera_capturing" = "Vastleggen…";
+"cunning_document_scanner_camera_processing" = "Document voorbereiden…";
+"cunning_document_scanner_camera_auto" = "Automatisch";
+"cunning_document_scanner_camera_manual" = "Handmatig";
+"cunning_document_scanner_camera_capture" = "Vastleggen";
+"cunning_document_scanner_camera_flash_auto" = "Flitser: automatisch";
+"cunning_document_scanner_camera_flash_on" = "Flitser: aan";
+"cunning_document_scanner_camera_flash_off" = "Flitser: uit";

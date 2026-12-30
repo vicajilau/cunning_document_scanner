@@ -10,3 +10,14 @@
 "cunning_document_scanner_filter_color" = "ألوان";
 "cunning_document_scanner_filter_grayscale" = "تدرج الرمادي";
 "cunning_document_scanner_filter_bw" = "أسود وأبيض";
+"cunning_document_scanner_camera_searching" = "ضع المستند أمام الكاميرا";
+"cunning_document_scanner_camera_move_closer" = "اقترب أكثر";
+"cunning_document_scanner_camera_hold_steady" = "ثبّت الجهاز";
+"cunning_document_scanner_camera_capturing" = "جارٍ الالتقاط…";
+"cunning_document_scanner_camera_processing" = "جارٍ تجهيز المستند…";
+"cunning_document_scanner_camera_auto" = "تلقائي";
+"cunning_document_scanner_camera_manual" = "يدوي";
+"cunning_document_scanner_camera_capture" = "التقاط";
+"cunning_document_scanner_camera_flash_auto" = "الفلاش: تلقائي";
+"cunning_document_scanner_camera_flash_on" = "الفلاش: تشغيل";
+"cunning_document_scanner_camera_flash_off" = "الفلاش: إيقاف";

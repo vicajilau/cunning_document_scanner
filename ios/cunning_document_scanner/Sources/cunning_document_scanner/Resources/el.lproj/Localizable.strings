@@ -10,3 +10,14 @@
 "cunning_document_scanner_filter_color" = "Έγχρωμο";
 "cunning_document_scanner_filter_grayscale" = "Κλίμακα γκρι";
 "cunning_document_scanner_filter_bw" = "A/M";
+"cunning_document_scanner_camera_searching" = "Τοποθετήστε το έγγραφο στο κάδρο";
+"cunning_document_scanner_camera_move_closer" = "Πλησιάστε";
+"cunning_document_scanner_camera_hold_steady" = "Κρατήστε τη συσκευή σταθερή";
+"cunning_document_scanner_camera_capturing" = "Λήψη…";
+"cunning_document_scanner_camera_processing" = "Προετοιμασία εγγράφου…";
+"cunning_document_scanner_camera_auto" = "Αυτόματα";
+"cunning_document_scanner_camera_manual" = "Χειροκίνητα";
+"cunning_document_scanner_camera_capture" = "Λήψη";
+"cunning_document_scanner_camera_flash_auto" = "Φλας: Αυτόματο";
+"cunning_document_scanner_camera_flash_on" = "Φλας: Ενεργό";
+"cunning_document_scanner_camera_flash_off" = "Φλας: Ανενεργό";

@@ -10,3 +10,14 @@
 "cunning_document_scanner_filter_color" = "สี";
 "cunning_document_scanner_filter_grayscale" = "ขาวดำ";
 "cunning_document_scanner_filter_bw" = "ขาวดำ";
+"cunning_document_scanner_camera_searching" = "วางเอกสารให้อยู่ในกรอบ";
+"cunning_document_scanner_camera_move_closer" = "ขยับเข้าไปใกล้อีก";
+"cunning_document_scanner_camera_hold_steady" = "ถืออุปกรณ์ให้นิ่ง";
+"cunning_document_scanner_camera_capturing" = "กำลังถ่าย…";
+"cunning_document_scanner_camera_processing" = "กำลังเตรียมเอกสาร…";
+"cunning_document_scanner_camera_auto" = "อัตโนมัติ";
+"cunning_document_scanner_camera_manual" = "ด้วยตนเอง";
+"cunning_document_scanner_camera_capture" = "ถ่าย";
+"cunning_document_scanner_camera_flash_auto" = "แฟลช: อัตโนมัติ";
+"cunning_document_scanner_camera_flash_on" = "แฟลช: เปิด";
+"cunning_document_scanner_camera_flash_off" = "แฟลช: ปิด";

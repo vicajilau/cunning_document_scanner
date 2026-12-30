@@ -10,3 +10,14 @@
 "cunning_document_scanner_filter_grayscale" = "Grayscale";
 "cunning_document_scanner_filter_bw" = "B&W";
 
+"cunning_document_scanner_camera_searching" = "Position the document in view";
+"cunning_document_scanner_camera_move_closer" = "Move closer";
+"cunning_document_scanner_camera_hold_steady" = "Hold steady";
+"cunning_document_scanner_camera_capturing" = "Capturing…";
+"cunning_document_scanner_camera_processing" = "Preparing document…";
+"cunning_document_scanner_camera_auto" = "Auto";
+"cunning_document_scanner_camera_manual" = "Manual";
+"cunning_document_scanner_camera_capture" = "Capture";
+"cunning_document_scanner_camera_flash_auto" = "Flash: Auto";
+"cunning_document_scanner_camera_flash_on" = "Flash: On";
+"cunning_document_scanner_camera_flash_off" = "Flash: Off";

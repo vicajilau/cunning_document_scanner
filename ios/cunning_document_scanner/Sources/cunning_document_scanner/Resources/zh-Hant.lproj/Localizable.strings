@@ -10,3 +10,14 @@
 "cunning_document_scanner_filter_color" = "彩色";
 "cunning_document_scanner_filter_grayscale" = "灰階";
 "cunning_document_scanner_filter_bw" = "黑白";
+"cunning_document_scanner_camera_searching" = "將文件置於取景框內";
+"cunning_document_scanner_camera_move_closer" = "再靠近一些";
+"cunning_document_scanner_camera_hold_steady" = "請保持裝置穩定";
+"cunning_document_scanner_camera_capturing" = "正在拍攝…";
+"cunning_document_scanner_camera_processing" = "正在準備文件…";
+"cunning_document_scanner_camera_auto" = "自動";
+"cunning_document_scanner_camera_manual" = "手動";
+"cunning_document_scanner_camera_capture" = "拍攝";
+"cunning_document_scanner_camera_flash_auto" = "閃光燈：自動";
+"cunning_document_scanner_camera_flash_on" = "閃光燈：開啟";
+"cunning_document_scanner_camera_flash_off" = "閃光燈：關閉";

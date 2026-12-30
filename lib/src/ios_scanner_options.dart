@@ -14,6 +14,9 @@ import 'ios_image_format.dart';
 ///
 /// [defaultFilter] and [showFilterBar] configure the filter selector of the
 /// custom cropper shown for gallery imports.
+///
+/// [singlePageCamera] replaces the system document camera with the plugin's
+/// own camera when `noOfPages` is 1, so the scan ends after one page.
 final class IosScannerOptions {
   /// Creates a [IosScannerOptions].
   ///
@@ -23,6 +26,7 @@ final class IosScannerOptions {
     this.jpgCompressionQuality = 1.0,
     this.defaultFilter = IosDocumentFilter.original,
     this.showFilterBar = true,
+    this.singlePageCamera = false,
   }) {
     if (jpgCompressionQuality < 0.0 || jpgCompressionQuality > 1.0) {
       throw ArgumentError.value(
@@ -57,11 +61,25 @@ final class IosScannerOptions {
   /// [defaultFilter]. Defaults to true.
   final bool showFilterBar;
 
+  /// Whether single-page camera scans use the plugin's own camera.
+  ///
+  /// The system document camera (`VNDocumentCameraViewController`) has no page
+  /// limit: after the first page it keeps scanning and only finishes when the
+  /// user taps Save. When this is true and `noOfPages` is 1, the plugin's own
+  /// camera is shown instead. It outlines the document live, captures it
+  /// automatically once held steady (or with the shutter in manual mode), and
+  /// then opens the cropper with the detected corners, where [defaultFilter]
+  /// and [showFilterBar] apply. Cancelling the cropper returns to the camera.
+  ///
+  /// Has no effect when `noOfPages` is greater than 1. Defaults to false.
+  final bool singlePageCamera;
+
   /// Serializes these options for the method channel.
   Map<String, dynamic> toMap() => <String, dynamic>{
         'imageFormat': imageFormat.name,
         'jpgCompressionQuality': jpgCompressionQuality,
         'defaultFilter': defaultFilter.methodChannelValue,
         'showFilterBar': showFilterBar,
+        'singlePageCamera': singlePageCamera,
       };
 }

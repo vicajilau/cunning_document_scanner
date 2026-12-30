@@ -10,3 +10,14 @@
 "cunning_document_scanner_filter_color" = "Kolorea";
 "cunning_document_scanner_filter_grayscale" = "Gris-eskala";
 "cunning_document_scanner_filter_bw" = "Z/B";
+"cunning_document_scanner_camera_searching" = "Jarri dokumentua koadroan";
+"cunning_document_scanner_camera_move_closer" = "Hurbildu gehiago";
+"cunning_document_scanner_camera_hold_steady" = "Eutsi gailuari geldi";
+"cunning_document_scanner_camera_capturing" = "Kapturatzen…";
+"cunning_document_scanner_camera_processing" = "Dokumentua prestatzen…";
+"cunning_document_scanner_camera_auto" = "Automatikoa";
+"cunning_document_scanner_camera_manual" = "Eskuzkoa";
+"cunning_document_scanner_camera_capture" = "Kapturatu";
+"cunning_document_scanner_camera_flash_auto" = "Flasha: automatikoa";
+"cunning_document_scanner_camera_flash_on" = "Flasha: aktibatuta";
+"cunning_document_scanner_camera_flash_off" = "Flasha: desaktibatuta";

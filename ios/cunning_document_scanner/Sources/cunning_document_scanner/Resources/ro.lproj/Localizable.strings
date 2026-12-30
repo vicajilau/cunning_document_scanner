@@ -10,3 +10,14 @@
 "cunning_document_scanner_filter_color" = "Culoare";
 "cunning_document_scanner_filter_grayscale" = "Tonuri de gri";
 "cunning_document_scanner_filter_bw" = "A/N";
+"cunning_document_scanner_camera_searching" = "Încadrați documentul";
+"cunning_document_scanner_camera_move_closer" = "Apropiați-vă";
+"cunning_document_scanner_camera_hold_steady" = "Țineți dispozitivul nemișcat";
+"cunning_document_scanner_camera_capturing" = "Se capturează…";
+"cunning_document_scanner_camera_processing" = "Se pregătește documentul…";
+"cunning_document_scanner_camera_auto" = "Automat";
+"cunning_document_scanner_camera_manual" = "Manual";
+"cunning_document_scanner_camera_capture" = "Capturează";
+"cunning_document_scanner_camera_flash_auto" = "Bliț: automat";
+"cunning_document_scanner_camera_flash_on" = "Bliț: pornit";
+"cunning_document_scanner_camera_flash_off" = "Bliț: oprit";

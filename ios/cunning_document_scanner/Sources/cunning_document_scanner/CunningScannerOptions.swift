@@ -62,6 +62,9 @@ struct CunningScannerOptions {
     /// Whether the filter selector is shown in the custom cropper.
     let showFilterBar: Bool
 
+    /// Whether a single-page camera scan uses the plugin's own camera instead of VisionKit's.
+    let singlePageCamera: Bool
+
     /// Creates scanner options with default settings.
     init() {
         self.imageFormat = .png
@@ -71,6 +74,7 @@ struct CunningScannerOptions {
         self.noOfPages = 100
         self.defaultFilter = .original
         self.showFilterBar = true
+        self.singlePageCamera = false
     }
 
     /// Creates scanner options with specified settings.
@@ -81,7 +85,8 @@ struct CunningScannerOptions {
         scannerSource: CunningScannerSource,
         noOfPages: Int = 100,
         defaultFilter: DocumentFilter = .original,
-        showFilterBar: Bool = true
+        showFilterBar: Bool = true,
+        singlePageCamera: Bool = false
     ) {
         self.imageFormat = imageFormat
         self.jpgCompressionQuality = jpgCompressionQuality
@@ -90,6 +95,7 @@ struct CunningScannerOptions {
         self.noOfPages = noOfPages
         self.defaultFilter = defaultFilter
         self.showFilterBar = showFilterBar
+        self.singlePageCamera = singlePageCamera
     }
 
     /// Splits `pageCount` scanned pages into those returned under `noOfPages` and those dropped.
@@ -119,6 +125,7 @@ struct CunningScannerOptions {
         let jpgCompressionQuality = (scannerOptionsDict?["jpgCompressionQuality"] as? Double) ?? 1.0
         let defaultFilterName = (scannerOptionsDict?["defaultFilter"] as? String) ?? "original"
         let showFilterBar = (scannerOptionsDict?["showFilterBar"] as? Bool) ?? true
+        let singlePageCamera = (scannerOptionsDict?["singlePageCamera"] as? Bool) ?? false
 
         return CunningScannerOptions(
             imageFormat: CunningScannerImageFormat(rawValue: imageFormat) ?? .png,
@@ -127,7 +134,8 @@ struct CunningScannerOptions {
             scannerSource: scannerSource,
             noOfPages: noOfPages,
             defaultFilter: DocumentFilter(methodChannelValue: defaultFilterName),
-            showFilterBar: showFilterBar
+            showFilterBar: showFilterBar,
+            singlePageCamera: singlePageCamera
         )
     }
 }

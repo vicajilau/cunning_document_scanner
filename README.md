@@ -293,6 +293,23 @@ Images imported from the gallery go through the plugin's own cropper, which offe
 > [!NOTE]
 > These options only affect the plugin's cropper. The system document camera (`VNDocumentCameraViewController`) applies its own processing and VisionKit exposes no scanner mode or filter toggle for it.
 
+#### Single-Page Camera
+
+The system document camera has no page limit: after the first page it keeps scanning and only finishes when the user taps **Save**, so `noOfPages: 1` can only drop the extra pages afterwards. For flows that always take exactly one page (a receipt, an ID, an invoice), set `singlePageCamera` and the plugin shows its own camera instead:
+
+```dart
+   final result = await CunningDocumentScanner.scanDocuments(
+      noOfPages: 1,
+      iosScannerOptions: IosScannerOptions(singlePageCamera: true),
+   );
+```
+
+- The document is outlined live (Vision document segmentation).
+- In **Auto** mode it is captured once it has been held steady for about a second; in **Manual** mode the shutter captures it. Flash can be set to Auto, On or Off.
+- The capture then opens the plugin's cropper with the detected corners, so the user can adjust them, rotate or pick a filter (`defaultFilter` and `showFilterBar` apply). **Done** ends the scan; cancelling returns to the camera for a retake.
+
+The option is ignored when `noOfPages` is greater than 1, which keeps using the system document camera.
+
 ## Customization
 
 The plugin's native UI reads its text and colors from named resources, and it looks in **your** application before its own. Redeclaring a name in your app therefore overrides it — no fork and no configuration.
@@ -331,7 +348,7 @@ Declare the plugin's key in your app's `Localizable.strings`. The plugin resolve
 "cunning_document_scanner_gallery" = "Elegir de la galería";
 ```
 
-The available keys are `camera`, `gallery`, `cancel`, `crop_title`, `discard_title`, `discard_message`, `discard`, `filter_original`, `filter_color`, `filter_grayscale` and `filter_bw`, each prefixed with `cunning_document_scanner_`. See [`en.lproj/Localizable.strings`](ios/cunning_document_scanner/Sources/cunning_document_scanner/Resources/en.lproj/Localizable.strings) for the full list.
+The available keys are `camera`, `gallery`, `cancel`, `crop_title`, `discard_title`, `discard_message`, `discard`, `filter_original`, `filter_color`, `filter_grayscale` and `filter_bw`, plus the [single-page camera](#single-page-camera) texts `camera_searching`, `camera_move_closer`, `camera_hold_steady`, `camera_capturing`, `camera_processing`, `camera_auto`, `camera_manual`, `camera_capture`, `camera_flash_auto`, `camera_flash_on` and `camera_flash_off`, each prefixed with `cunning_document_scanner_`. See [`en.lproj/Localizable.strings`](ios/cunning_document_scanner/Sources/cunning_document_scanner/Resources/en.lproj/Localizable.strings) for the full list.
 
 > [!NOTE]
 > Colors on iOS are currently hard-coded in Swift and cannot be overridden this way. Only text is customizable on that platform.

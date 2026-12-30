@@ -1,3 +1,8 @@
+## Unreleased
+
+### Added
+* iOS: `IosScannerOptions.singlePageCamera`. With `noOfPages: 1`, the plugin shows its own camera instead of `VNDocumentCameraViewController`, which has no page limit and waits for a second page until the user taps Save. The document is outlined live and captured automatically once held steady (or manually), then opened in the cropper with the detected corners.
+
 ## 3.1.0
 
 ### Added

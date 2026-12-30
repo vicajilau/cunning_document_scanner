@@ -10,3 +10,14 @@
 "cunning_document_scanner_filter_color" = "Колір";
 "cunning_document_scanner_filter_grayscale" = "Відтінки сірого";
 "cunning_document_scanner_filter_bw" = "Ч/Б";
+"cunning_document_scanner_camera_searching" = "Наведіть камеру на документ";
+"cunning_document_scanner_camera_move_closer" = "Підійдіть ближче";
+"cunning_document_scanner_camera_hold_steady" = "Тримайте пристрій нерухомо";
+"cunning_document_scanner_camera_capturing" = "Зйомка…";
+"cunning_document_scanner_camera_processing" = "Підготовка документа…";
+"cunning_document_scanner_camera_auto" = "Авто";
+"cunning_document_scanner_camera_manual" = "Вручну";
+"cunning_document_scanner_camera_capture" = "Зняти";
+"cunning_document_scanner_camera_flash_auto" = "Спалах: авто";
+"cunning_document_scanner_camera_flash_on" = "Спалах: увімк.";
+"cunning_document_scanner_camera_flash_off" = "Спалах: вимк.";

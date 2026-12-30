@@ -10,3 +10,14 @@
 "cunning_document_scanner_filter_color" = "Warna";
 "cunning_document_scanner_filter_grayscale" = "Skala Abu-abu";
 "cunning_document_scanner_filter_bw" = "Hitam Putih";
+"cunning_document_scanner_camera_searching" = "Posisikan dokumen dalam bingkai";
+"cunning_document_scanner_camera_move_closer" = "Dekatkan";
+"cunning_document_scanner_camera_hold_steady" = "Tahan perangkat dengan stabil";
+"cunning_document_scanner_camera_capturing" = "Mengambil…";
+"cunning_document_scanner_camera_processing" = "Menyiapkan dokumen…";
+"cunning_document_scanner_camera_auto" = "Otomatis";
+"cunning_document_scanner_camera_manual" = "Manual";
+"cunning_document_scanner_camera_capture" = "Ambil";
+"cunning_document_scanner_camera_flash_auto" = "Flash: Otomatis";
+"cunning_document_scanner_camera_flash_on" = "Flash: Nyala";
+"cunning_document_scanner_camera_flash_off" = "Flash: Mati";
